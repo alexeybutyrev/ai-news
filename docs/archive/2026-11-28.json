@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T15:24:05.033842",
+  "articles": [
+    {
+      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "has_image": false,
+      "relevance_score": 11.0,
+      "topic": "LLMs",
+      "tldr": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work. Relevant for understanding current AI trends.",
+      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
+      "formatted_date": "November 28, 2026"
+    },
+    {
+      "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
+      "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
+      "summary": "November 23, 2026 \u2014 Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit.",
+      "image": null,
+      "source": "Latent Space",
+      "priority": 1,
+      "date": "Tue, 24 Nov 2026 04:14:16 GMT",
+      "has_image": false,
+      "relevance_score": 8.0,
+      "topic": "Hardware",
+      "tldr": "November 23, 2026 \u2014 Nvidia reinstates its founder, and OpenAI publishes its internal loss curve and proposes a shared training limit. Relevant for understanding current AI trends.",
+      "importance": "Hardware independence could reduce OpenAI's compute costs significantly.",
+      "formatted_date": "November 24, 2026"
+    },
+    {
+      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "has_image": false,
+      "relevance_score": 7.0,
+      "topic": "AI News",
+      "tldr": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own. Relevant for understanding current AI trends.",
+      "importance": "Important for understanding the AI market leader's direction.",
+      "formatted_date": "November 28, 2026"
+    },
+    {
+      "title": "The Revolution vs The Renaissance \u2014 Thariq Shihipar, OpenAI",
+      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
+      "summary": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...",
+      "image": null,
+      "source": "Latent Space",
+      "priority": 1,
+      "date": "Wed, 25 Nov 2026 22:28:01 GMT",
+      "has_image": false,
+      "relevance_score": 7.0,
+      "topic": "AI News",
+      "tldr": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. This development highlights the rapidly evolving AI landscape.",
+      "importance": "Important for understanding the AI market leader's direction.",
+      "formatted_date": "November 25, 2026"
+    }
+  ]
+}
