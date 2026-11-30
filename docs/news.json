@@ -1,22 +1,7 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T15:24:05.033842",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T18:55:58.098167",
   "articles": [
-    {
-      "title": "Anthropic denies that Claude is \u2018trained to sabotage work\u2019",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "priority": 1,
-      "date": "Sat, 28 Nov 2026 20:45:00 +0000",
-      "has_image": false,
-      "relevance_score": 11.0,
-      "topic": "LLMs",
-      "tldr": "Anthropic has been trying to address accusations that the company\u2019s chatbot Claude is sabotaging certain types of work. Relevant for understanding current AI trends.",
-      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
-      "formatted_date": "November 28, 2026"
-    },
     {
       "title": "[AINews] Jensen Is Back! and OpenAI Shows Its Pretraining Curve, joined by Microsoft",
       "url": "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/",
@@ -33,21 +18,6 @@
       "formatted_date": "November 24, 2026"
     },
     {
-      "title": "OpenAI\u2019s new countersuit accuses Apple of \u2018unlawfully pressuring vendors\u2019",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "image": null,
-      "source": "TechCrunch AI",
-      "priority": 1,
-      "date": "Sat, 28 Nov 2026 17:46:47 +0000",
-      "has_image": false,
-      "relevance_score": 7.0,
-      "topic": "AI News",
-      "tldr": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own. Relevant for understanding current AI trends.",
-      "importance": "Important for understanding the AI market leader's direction.",
-      "formatted_date": "November 28, 2026"
-    },
-    {
       "title": "The Revolution vs The Renaissance \u2014 Thariq Shihipar, OpenAI",
       "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
       "summary": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in t...",
@@ -61,6 +31,36 @@
       "tldr": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. This development highlights the rapidly evolving AI landscape.",
       "importance": "Important for understanding the AI market leader's direction.",
       "formatted_date": "November 25, 2026"
+    },
+    {
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sun, 29 Nov 2026 21:54:57 +0000",
+      "has_image": false,
+      "relevance_score": 6.0,
+      "topic": "Startups",
+      "tldr": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin. Relevant for understanding current AI trends.",
+      "importance": "Funding trends reveal where investors see AI opportunities.",
+      "formatted_date": "November 29, 2026"
+    },
+    {
+      "title": "Whatever you do with AI, don\u2019t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sun, 29 Nov 2026 21:29:31 +0000",
+      "has_image": false,
+      "relevance_score": 5.0,
+      "topic": "AI News",
+      "tldr": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates. Relevant for understanding current AI trends.",
+      "importance": "Relevant for staying current with AI industry developments.",
+      "formatted_date": "November 29, 2026"
     }
   ]
 }
