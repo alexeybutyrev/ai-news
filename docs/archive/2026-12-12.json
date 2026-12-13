@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T21:15:03.114230",
+  "articles": [
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sat, 12 Dec 2026 18:00:00 +0000",
+      "has_image": false,
+      "relevance_score": 10.0,
+      "topic": "Safety",
+      "tldr": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety. Relevant for understanding current AI trends.",
+      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
+      "formatted_date": "December 12, 2026"
+    },
+    {
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "summary": "December 11, 2026 \u2014 When is it worth giving Codex the whole day? OpenAI\u2019s kernel benchmark makes a good case.",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/f990fd5a-ec74-44f2-901b-c5703160c048/image.png?t=1797049371",
+      "source": "Latent Space",
+      "priority": 1,
+      "date": "Sat, 12 Dec 2026 04:30:34 GMT",
+      "has_image": true,
+      "relevance_score": 9.0,
+      "topic": "LLMs",
+      "tldr": "December 11, 2026 \u2014 When is it worth giving Codex the whole day? This development highlights the rapidly evolving AI landscape.",
+      "importance": "Important for understanding the AI market leader's direction.",
+      "formatted_date": "December 12, 2026"
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sat, 12 Dec 2026 17:27:55 +0000",
+      "has_image": false,
+      "relevance_score": 7.0,
+      "topic": "AI News",
+      "tldr": "OpenAI reportedly missed most of its revenue targets in November. Relevant for understanding current AI trends.",
+      "importance": "Important for understanding the AI market leader's direction.",
+      "formatted_date": "December 12, 2026"
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sat, 12 Dec 2026 20:50:56 +0000",
+      "has_image": false,
+      "relevance_score": 6.0,
+      "topic": "Startups",
+      "tldr": "The news is ostensibly unrelated to accusations about Mercor's business in China. Relevant for understanding current AI trends.",
+      "importance": "Google's AI moves impact billions of users across search and cloud.",
+      "formatted_date": "December 12, 2026"
+    },
+    {
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "summary": "December 10, 2026 \u2014 The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "image": null,
+      "source": "Latent Space",
+      "priority": 1,
+      "date": "Sat, 12 Dec 2026 01:57:00 GMT",
+      "has_image": false,
+      "relevance_score": 5.0,
+      "topic": "AI News",
+      "tldr": "December 10, 2026 \u2014 The TRACE Act has different rules for the person who uploads the weights and the one who downloads them. Relevant for understanding current AI trends.",
+      "importance": "Relevant for staying current with AI industry developments.",
+      "formatted_date": "December 12, 2026"
+    }
+  ]
+}
