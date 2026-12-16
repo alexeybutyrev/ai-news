@@ -1,11 +1,11 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T02:09:26.209094",
+  "generated_at": "2026-12-16T16:59:25.488261",
   "articles": [
     {
-      "title": "Goodfire, one of OpenAI\u2019s safety auditors,  raises $200M at $2.1B valuation",
+      "title": "Goodfire, one of OpenAI\u2019s safety auditors, raises $200M at $2.1B valuation",
       "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "summary": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates. ",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates. ",
       "image": null,
       "source": "TechCrunch AI",
       "priority": 1,
@@ -108,36 +108,6 @@
       "formatted_date": "December 15, 2026"
     },
     {
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "summary": "",
-      "image": null,
-      "source": "DeepMind",
-      "priority": 2,
-      "date": "Tue, 15 Dec 2026 09:55:26 +0000",
-      "has_image": false,
-      "relevance_score": 5.0,
-      "topic": "LLMs",
-      "tldr": "This article covers gemini decision 2: a frontier decision model. Important for staying current with AI developments.",
-      "importance": "Google's AI moves impact billions of users across search and cloud.",
-      "formatted_date": "December 15, 2026"
-    },
-    {
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "summary": "",
-      "image": null,
-      "source": "DeepMind",
-      "priority": 2,
-      "date": "Tue, 15 Dec 2026 17:53:30 +0000",
-      "has_image": false,
-      "relevance_score": 4.0,
-      "topic": "LLMs",
-      "tldr": "This article covers how gemini 4 is helping scientists accelerate their research. Important for staying current with AI developments.",
-      "importance": "Google's AI moves impact billions of users across search and cloud.",
-      "formatted_date": "December 15, 2026"
-    },
-    {
       "title": "Pack a parachute: OpenAI Skydive aims to get you jumping into agentic PC ops",
       "url": "https://www.theregister.com/ai-and-ml/2026/12/15/pack-a-parachute-openai-skydive-aims-to-get-you-jumping-into-agentic-pc-ops/5316574",
       "summary": " We'll stream your screen to our AI model and operate your computer for you ",
@@ -150,6 +120,21 @@
       "topic": "AI News",
       "tldr": "We'll stream your screen to our AI model and operate your computer for you Relevant for understanding current AI trends.",
       "importance": "Important for understanding the AI market leader's direction.",
+      "formatted_date": "December 15, 2026"
+    },
+    {
+      "title": "Google\u2019s Latest AI Model Let Me Strip My Selfie\u2014and Yank the Briefs Down",
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "summary": "With Google\u2019s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area\u2014all while never typing a single prompt.",
+      "image": null,
+      "source": "Wired",
+      "priority": 2,
+      "date": "Tue, 15 Dec 2026 10:00:00 +0000",
+      "has_image": false,
+      "relevance_score": 3.0,
+      "topic": "AI News",
+      "tldr": "With Google\u2019s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area\u2014all while never typing a single prompt. Relevant for understanding current AI trends.",
+      "importance": "Google's AI moves impact billions of users across search and cloud.",
       "formatted_date": "December 15, 2026"
     }
   ]
