@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T14:50:53.313280",
+  "articles": [
+    {
+      "title": "\u2018Dune\u2019 director says \u2018there\u2019s no AI in the film\u2019",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sun, 20 Dec 2026 21:48:42 +0000",
+      "has_image": false,
+      "relevance_score": 5.0,
+      "topic": "AI News",
+      "tldr": "\"If it replaces human creativity, then there's a problem.\" Relevant for understanding current AI trends.",
+      "importance": "Relevant for staying current with AI industry developments.",
+      "formatted_date": "December 20, 2026"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The House could take up the bill on Monday.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sun, 20 Dec 2026 21:05:06 +0000",
+      "has_image": false,
+      "relevance_score": 5.0,
+      "topic": "Hardware",
+      "tldr": "The House could take up the bill on Monday. Relevant for understanding current AI trends.",
+      "importance": "Hardware advances directly affect AI compute costs and availability.",
+      "formatted_date": "December 20, 2026"
+    },
+    {
+      "title": "Timoth\u00e9e Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "summary": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sun, 20 Dec 2026 17:26:34 +0000",
+      "has_image": false,
+      "relevance_score": 5.0,
+      "topic": "AI News",
+      "tldr": "Timoth\u00e9e Chalamet ended his fourth stint hosting \u201cSaturday NIght Live\u201d with an F-bomb and a plea to the AI industry. Relevant for understanding current AI trends.",
+      "importance": "Relevant for staying current with AI industry developments.",
+      "formatted_date": "December 20, 2026"
+    },
+    {
+      "title": "I Let OpenAI\u2019s Skydive Loose on My iPhone\u2014and I Could Barely Keep Up",
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "summary": "OpenAI\u2019s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It\u2019s scary fast and got me $20 off.",
+      "image": null,
+      "source": "Wired",
+      "priority": 2,
+      "date": "Sun, 20 Dec 2026 10:30:00 +0000",
+      "has_image": false,
+      "relevance_score": 4.0,
+      "topic": "AI News",
+      "tldr": "OpenAI\u2019s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. This development highlights the rapidly evolving AI landscape.",
+      "importance": "Important for understanding the AI market leader's direction.",
+      "formatted_date": "December 20, 2026"
+    }
+  ]
+}
