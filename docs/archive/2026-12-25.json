@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T12:47:15.761991",
+  "articles": [
+    {
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "summary": "December 21, 2026 \u2014 Opus leads on intelligence and cost efficiency as developers push back on Anthropic\u2019s pretraining safeguards.",
+      "image": null,
+      "source": "Latent Space",
+      "priority": 1,
+      "date": "Tue, 22 Dec 2026 03:18:21 GMT",
+      "has_image": false,
+      "relevance_score": 12.0,
+      "topic": "LLMs",
+      "tldr": "December 21, 2026 \u2014 Opus leads on intelligence and cost efficiency as developers push back on Anthropic\u2019s pretraining safeguards. Relevant for understanding current AI trends.",
+      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
+      "formatted_date": "December 22, 2026"
+    },
+    {
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "summary": "December 23, 2026 \u2014 How three labs supervise the agents helping build their next models.",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9e317bdc-9fa2-43cc-a4fd-6d23bef44506/agent-oversight.png?t=1798098468",
+      "source": "Latent Space",
+      "priority": 1,
+      "date": "Thu, 24 Dec 2026 08:09:05 GMT",
+      "has_image": true,
+      "relevance_score": 10.0,
+      "topic": "AI News",
+      "tldr": "December 23, 2026 \u2014 How three labs supervise the agents helping build their next models. Relevant for understanding current AI trends.",
+      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
+      "formatted_date": "December 24, 2026"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "has_image": false,
+      "relevance_score": 6.0,
+      "topic": "Safety",
+      "tldr": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond. Relevant for understanding current AI trends.",
+      "importance": "AI safety developments shape how companies deploy models responsibly.",
+      "formatted_date": "December 25, 2026"
+    },
+    {
+      "title": "Tiny trackers are unlocking the lives of insects",
+      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,\u2026",
+      "image": null,
+      "source": "MIT Tech Review",
+      "priority": 1,
+      "date": "Fri, 25 Dec 2026 10:00:00 +0000",
+      "has_image": false,
+      "relevance_score": 5.0,
+      "topic": "AI News",
+      "tldr": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. This development highlights the rapidly evolving AI landscape.",
+      "importance": "Relevant for staying current with AI industry developments.",
+      "formatted_date": "December 25, 2026"
+    },
+    {
+      "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
+      "summary": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
+      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
+      "source": "Interconnects",
+      "priority": 2,
+      "date": "Sat, 19 Dec 2026 14:24:43 GMT",
+      "has_image": true,
+      "relevance_score": 4.0,
+      "topic": "Safety",
+      "tldr": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. This development highlights the rapidly evolving AI landscape.",
+      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
+      "formatted_date": "December 19, 2026"
+    }
+  ]
+}
