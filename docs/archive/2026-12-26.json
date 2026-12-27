@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:58:12.173382",
+  "articles": [
+    {
+      "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+      "summary": "December 21, 2026 \u2014 Opus leads on intelligence and cost efficiency as developers push back on Anthropic\u2019s pretraining safeguards.",
+      "image": null,
+      "source": "Latent Space",
+      "priority": 1,
+      "date": "Tue, 22 Dec 2026 03:18:21 GMT",
+      "has_image": false,
+      "relevance_score": 12.0,
+      "topic": "LLMs",
+      "tldr": "December 21, 2026 \u2014 Opus leads on intelligence and cost efficiency as developers push back on Anthropic\u2019s pretraining safeguards. Relevant for understanding current AI trends.",
+      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
+      "formatted_date": "December 22, 2026"
+    },
+    {
+      "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "summary": "December 23, 2026 \u2014 How three labs supervise the agents helping build their next models.",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/9e317bdc-9fa2-43cc-a4fd-6d23bef44506/agent-oversight.png?t=1798098468",
+      "source": "Latent Space",
+      "priority": 1,
+      "date": "Thu, 24 Dec 2026 08:09:05 GMT",
+      "has_image": true,
+      "relevance_score": 10.0,
+      "topic": "AI News",
+      "tldr": "December 23, 2026 \u2014 How three labs supervise the agents helping build their next models. Relevant for understanding current AI trends.",
+      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
+      "formatted_date": "December 24, 2026"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sat, 26 Dec 2026 21:30:32 +0000",
+      "has_image": false,
+      "relevance_score": 5.0,
+      "topic": "AI News",
+      "tldr": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange. Relevant for understanding current AI trends.",
+      "importance": "Relevant for staying current with AI industry developments.",
+      "formatted_date": "December 26, 2026"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "has_image": false,
+      "relevance_score": 5.0,
+      "topic": "Research",
+      "tldr": "A strategic pivot reveals changing priorities. This signals a shift in the company's AI direction.",
+      "importance": "Relevant for staying current with AI industry developments.",
+      "formatted_date": "December 26, 2026"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "summary": "Level up your AI interactions, even if you\u2019re not on a paid Gemini plan.",
+      "image": null,
+      "source": "Wired",
+      "priority": 2,
+      "date": "Sat, 26 Dec 2026 10:30:00 +0000",
+      "has_image": false,
+      "relevance_score": 4.0,
+      "topic": "LLMs",
+      "tldr": "Level up your AI interactions, even if you\u2019re not on a paid Gemini plan. Relevant for understanding current AI trends.",
+      "importance": "Google's AI moves impact billions of users across search and cloud.",
+      "formatted_date": "December 26, 2026"
+    }
+  ]
+}

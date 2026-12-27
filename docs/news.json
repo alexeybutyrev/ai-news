@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T12:47:15.761991",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T12:58:12.173382",
   "articles": [
     {
       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
@@ -33,49 +33,49 @@
       "formatted_date": "December 24, 2026"
     },
     {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "image": null,
       "source": "TechCrunch AI",
       "priority": 1,
-      "date": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "has_image": false,
-      "relevance_score": 6.0,
-      "topic": "Safety",
-      "tldr": "Forget rage-quitting \u2014 AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond. Relevant for understanding current AI trends.",
-      "importance": "AI safety developments shape how companies deploy models responsibly.",
-      "formatted_date": "December 25, 2026"
-    },
-    {
-      "title": "Tiny trackers are unlocking the lives of insects",
-      "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,\u2026",
-      "image": null,
-      "source": "MIT Tech Review",
-      "priority": 1,
-      "date": "Fri, 25 Dec 2026 10:00:00 +0000",
+      "date": "Sat, 26 Dec 2026 21:30:32 +0000",
       "has_image": false,
       "relevance_score": 5.0,
       "topic": "AI News",
-      "tldr": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. This development highlights the rapidly evolving AI landscape.",
+      "tldr": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange. Relevant for understanding current AI trends.",
       "importance": "Relevant for staying current with AI industry developments.",
-      "formatted_date": "December 25, 2026"
+      "formatted_date": "December 26, 2026"
     },
     {
-      "title": "Anthropic\u2019s guardrails against open science will rapidly increase AI risk",
-      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open",
-      "summary": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. Safety is a problem you cannot solve on your own.",
-      "image": "https://substack-post-media.s3.amazonaws.com/public/images/fb245597-7454-4de0-a306-a13307eae3bc_3182x1790.png",
-      "source": "Interconnects",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "has_image": false,
+      "relevance_score": 5.0,
+      "topic": "Research",
+      "tldr": "A strategic pivot reveals changing priorities. This signals a shift in the company's AI direction.",
+      "importance": "Relevant for staying current with AI industry developments.",
+      "formatted_date": "December 26, 2026"
+    },
+    {
+      "title": "Google Gemini AI Gems Are Becoming Skills\u2014and They\u2019re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "summary": "Level up your AI interactions, even if you\u2019re not on a paid Gemini plan.",
+      "image": null,
+      "source": "Wired",
       "priority": 2,
-      "date": "Sat, 19 Dec 2026 14:24:43 GMT",
-      "has_image": true,
+      "date": "Sat, 26 Dec 2026 10:30:00 +0000",
+      "has_image": false,
       "relevance_score": 4.0,
-      "topic": "Safety",
-      "tldr": "Dear Anthropic: Knowledge in your hands isn\u2019t safer than knowledge in ours. This development highlights the rapidly evolving AI landscape.",
-      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
-      "formatted_date": "December 19, 2026"
+      "topic": "LLMs",
+      "tldr": "Level up your AI interactions, even if you\u2019re not on a paid Gemini plan. Relevant for understanding current AI trends.",
+      "importance": "Google's AI moves impact billions of users across search and cloud.",
+      "formatted_date": "December 26, 2026"
     }
   ]
 }
