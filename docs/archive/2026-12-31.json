@@ -1,0 +1,66 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T14:48:18.103828",
+  "articles": [
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn\u2019t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Thu, 31 Dec 2026 18:30:00 +0000",
+      "has_image": false,
+      "relevance_score": 10.0,
+      "topic": "Startups",
+      "tldr": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations. Relevant for understanding current AI trends.",
+      "importance": "Important for understanding the AI market leader's direction.",
+      "formatted_date": "December 31, 2026"
+    },
+    {
+      "title": "[AINews] #DeClaude \u2014 Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "summary": "December 28, 2026 \u2014 Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
+      "image": null,
+      "source": "Latent Space",
+      "priority": 1,
+      "date": "Tue, 29 Dec 2026 06:27:20 GMT",
+      "has_image": false,
+      "relevance_score": 9.0,
+      "topic": "LLMs",
+      "tldr": "December 28, 2026 \u2014 Gergely Orosz uninstalls Claude Desktop. This development highlights the rapidly evolving AI landscape.",
+      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
+      "formatted_date": "December 29, 2026"
+    },
+    {
+      "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "summary": "December 31, 2026 \u2014 Grok 5 takes #1 on FrontierRSI. Would it still win if we dropped the four tasks Claude refused?",
+      "image": null,
+      "source": "Latent Space",
+      "priority": 1,
+      "date": "Fri, 01 Jan 2027 02:03:22 GMT",
+      "has_image": false,
+      "relevance_score": 7.0,
+      "topic": "LLMs",
+      "tldr": "[Ainews] Grok 5 demonstrates superior performance in benchmarks. This challenges the dominance of established AI models.",
+      "importance": "Claude's growth signals demand for AI safety-focused alternatives.",
+      "formatted_date": "January 01, 2027"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "image": null,
+      "source": "TechCrunch AI",
+      "priority": 1,
+      "date": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "has_image": false,
+      "relevance_score": 5.0,
+      "topic": "AI News",
+      "tldr": "AI may be coming up with ideas of its own now, including a strange new kind of math. Relevant for understanding current AI trends.",
+      "importance": "Relevant for staying current with AI industry developments.",
+      "formatted_date": "December 31, 2026"
+    }
+  ]
+}
